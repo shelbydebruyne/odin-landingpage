@@ -1,0 +1,34 @@
+body{
+    font-family: "Roboto",sans-serif;
+    margin:0;
+}
+
+.header-container
+{
+    background-color:#1F2937;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+     color:#F9FAF8;
+    padding:24px 144px;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.link-items {
+    display:flex;
+    justify-content:flex-end;
+    gap:20px;
+
+}
+
+a {
+    text-decoration: none;
+    color:#F9FAF8;
+}
+
+.hero{
+    
+}
